@@ -1,0 +1,21 @@
+# 사진에서 사람을 인식하여 분류하기 - 필요한 라이브러리
+# 설치: pip install -r requirements.txt   (그래픽카드(GPU) 없이 CPU만으로도 동작합니다)
+
+# 딥러닝 프레임워크 (torch.hub 로 YOLOv5 모델을 불러옵니다)
+torch>=2.0
+torchvision>=0.15
+
+# YOLOv5 코드(torch.hub)가 실행될 때 필요한 라이브러리
+ultralytics>=8.4.244
+ultralytics-thop>=2.2.5
+opencv-python>=4.6.0
+pandas>=1.1.4
+numpy>=1.23.5
+pillow>=10.3.0
+matplotlib>=3.3
+seaborn>=0.11.0
+scipy>=1.4.1
+requests>=2.32.2
+psutil
+packaging
+setuptools>=70.0.0
